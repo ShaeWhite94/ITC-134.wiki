@@ -1,4 +1,4 @@
-Welcome to the ITC-134 wiki!
+Welcome to my ITC-134 wiki!
 
 #Quarter Lecture Concepts
 
