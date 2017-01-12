@@ -10,6 +10,7 @@ C:\Users\Kris
 ```
 
 #Linux, Android
+![](https://blackmoreops.com/wp-content/uploads/2015/02/Linux-file-system-hierarchy-Linux-file-structure-optimized.jpg)
 ```
 /
 /home
