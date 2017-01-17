@@ -19,6 +19,5 @@ C:\Users\Kris    (Kris's user data: desktop, docs, pics, movies, etc....)
 ```
 
 #/lib.../bin
-Allows apps to talk to OS
-Acts as a translator between applications and Operating System
+Allows apps to talk to OS; Acts as a translator between applications and Operating System
 Languages: C, C++, Python, Ruby, Fortran, etc...
