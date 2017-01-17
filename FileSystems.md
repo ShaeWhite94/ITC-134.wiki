@@ -18,6 +18,6 @@ C:\Users\Kris    (Kris's user data: desktop, docs, pics, movies, etc....)
 /home/kris
 ```
 
-#/lib.../bin
+#/lib
 Allows apps to talk to OS; Acts as a translator between applications and Operating System
 Languages: C, C++, Python, Ruby, Fortran, etc...
