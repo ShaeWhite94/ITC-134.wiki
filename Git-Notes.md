@@ -1,0 +1,1 @@
+Git CMD ssl certificate error resolution - `git config --system http.sslcainfo "C:\Users\shwhite\AppData\Local\Programs\Git\mingw64\ssl\certs\ca-bundle.crt"`
